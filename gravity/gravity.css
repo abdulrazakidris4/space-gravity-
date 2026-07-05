@@ -1,0 +1,721 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+
+}
+body{
+    overflow-x:hidden ;
+    background-color: #dfdddd;
+}
+.section-header .image1{
+    width:2%;
+    border-radius:3px;
+    height:20px;
+}
+.section-header{
+    display: flex;
+    flex-direction: row;
+    margin-left:5%;
+    margin-top:2%;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    gap:5%;
+     justify-content: center;
+       margin-top:-2%;
+}
+nav a{
+    color: #fff;
+}
+.start{
+   position: absolute;
+   right: 5%;
+   top:40%;
+   border: 1px solid orange;
+   width:15%;
+   text-align: center;
+   background-color: orange;
+   border-radius:20px;
+}
+header{
+    background-color: rgb(24, 14, 14);
+    color: #fff;
+    height:50px;
+    top:2%;
+    width:95%;
+    position:fixed;
+    left: 2%;
+    border-radius: 10px;
+    z-index:999;
+}
+.image2{
+    width:20%;
+    height:30px;
+    border-radius: 20px;
+}
+ .section-being b{
+position: relative;
+left:20%;
+top:-30px;
+color:orange;
+}
+.section-being{
+    position:absolute;
+    top:20%;
+    left:5%;
+}
+.section-get{
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    position: relative;
+    top:10px;
+}
+.section-get .get1{
+    border: 1px solid orange;
+    width:20%;
+    height:15px;
+    text-align: center;
+    background-color:black;
+    border-radius: 20px;
+    color: white;
+}
+.section-get .watch{
+position: relative;
+top:-5px;
+}
+.section-get .watch .image3{
+    width:20%;
+    height:20px;
+    border:solid;
+    border-radius: 20px;
+    background-color: black;
+    position: relative;
+    top:5px;
+}
+.section-get :hover{
+color: orange;
+}
+.section-being .list{
+    position: relative;
+    top:50px;
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+}
+.section-bode .image4{
+    width:30%;
+    height:260px;
+    border-radius:70px 10px 10px 10px;
+}
+.section-bode1 .image5{
+    width:83%;
+    height:90px;
+    position: relative;
+    left:10%;
+    top:10px;
+    border-radius: 10px;
+}
+.section-bode1{
+    position: relative;
+    left:70%;
+    top:20px;
+    background-color: black;
+    height:160px;
+    width:23%;
+    border-radius: 10px;
+    color: #fff;
+}
+.section-bode1 h6{
+    position: relative;
+    top:10px;
+    left:5%;
+}
+.section-bode{
+    position:relative;
+    left:60%;
+    top:20vh;
+}
+.section-bode2 h5{
+    position: relative;
+    top:50px;
+    text-align: center;
+    color: #fff;
+}
+.section-bode2 .big-y{
+    font-size: 50px;
+}
+.all-section{
+    background-color: black;
+    position: absolute;
+    width:95%;
+    color: #fff;
+    left:2%;
+    top:20%;
+    height:110vh;
+    border-radius: 10px;
+}
+.special-first{
+    margin-top:140vh;
+    text-align: center;
+    
+}
+.special-first b{
+    color: orange;
+}
+.Special{
+    display: flex;
+    gap: 5%;
+    flex-direction: row;
+    justify-content: center;
+    position: relative;
+    top:70px;
+}
+.Special div{
+border: 1px solid black;
+width:25%;
+height:50vh;
+border-radius:10px;
+text-align: center;
+color: #fff;
+background-color: black;
+}
+.Special div .image6{
+    width:20%;
+    height:40px;
+    border-radius: 5px;
+    position: relative;
+    top:5vh;
+}
+.Special div b{
+    position: relative;
+    top:-2vh;
+}
+.Special div h6{
+    position: relative;
+top:15vh;
+}
+.about{
+    position: relative;
+    top:35vh;
+    left:100vh;
+    color: #fff;
+}
+.about b{
+    color: orange;
+}
+.about .number{
+    display: flex;
+    gap:4vh;
+    flex-direction: column;
+    position: relative;
+    left:-1%;
+    top:-10vh;
+}
+.about .number span{
+    border: solid orange;
+    width:2%;
+    padding:1px;
+    border-radius: 7px;
+    background-color: orange;
+
+}
+.about .list-about{
+    position: relative;
+    top:5vh;
+    display: flex;
+    flex-direction: column;
+    gap:5vh;
+}
+.list-about h6{
+    position: relative;
+    left:5%;
+}
+ .image7{
+    width:40%;
+    height:50vh;
+    position: relative;
+    left:40px;
+    top:20vh;
+    border-radius: 10px 30% 10px 10px;
+}
+.about .read{
+    border: 1px solid orange;
+    background-color: orange;
+    width:10%;
+    text-align: center;
+    border-radius: 10px;
+}
+.all-about{
+    background-color: black;
+    position: absolute;
+    width:96%;
+    margin-top:20vh;
+    left:2%;
+    height:90vh;
+    border-radius:10px;
+}
+.listing{
+    position: relative;
+    top:70vh;
+    left:7vh;
+}
+.listing .lis{
+    position: absolute;
+    right: 10%;
+    border: ipx solid orange;
+    background-color: orange;
+    width:15%;
+    text-align: center;
+    height:15px;
+    border-radius:10px;
+}
+.alisting{
+    display: flex;
+    gap:10px;
+    flex-direction:row;
+    margin-top:80vh;
+    justify-content: center;
+}
+.alisting div{
+    border: 1px solid  black;
+    width:25%;
+    height:40vh;
+    border-radius: 10px;
+    background-color: black;
+    color: #fff;
+}
+.alisting .image8{
+    width:95%;
+    height:20vh;
+    margin-left:2%;
+    margin-top:2%;
+    border-radius: 10px;
+
+}
+.alisting b{
+    margin-left:3%;
+}
+.alisting h6{
+    margin-left: 3%;
+}
+.client{
+    margin-top:20vh;
+    text-align: center;
+}
+.client .our{
+    color: orange;
+}
+.all-say{
+    border:  solid #fff;
+    overflow-x: auto;
+    width:95%;
+    height:54vh;
+    display: flex;
+    flex-direction: row;
+    margin-left:2%;
+}
+::-webkit-scrollbar{
+    display: none;
+}
+.say{
+    display: flex;
+    gap:2%;
+    flex-direction:row;
+}
+.say .kai{
+    border: solid black;
+    width:70vh;
+    height:50vh;
+    border-radius:10px;
+    background-color:black;
+}
+.ko {
+    position:relative;
+    left:2%;
+    margin-top:2%;
+    width:55vh;
+    background-color: rgb(83, 80, 80);
+    color: #fff;
+    height:30vh;
+    border-radius: 10px;
+
+}
+.ko h6{
+    position: absolute;
+    margin-top:10%;
+    margin-left:3%;
+    font-size:15px;
+}
+.image9{
+    width:10%;
+    height:10vh;
+    margin-left:5%;
+    margin-top:10%;
+    border-radius: 10px;
+}
+.comment{
+    color: #fff;
+    position: relative;
+    left:50px;
+    top:-30px;
+}
+.blog{
+    margin-left: 5%;
+}
+.blog b{
+    color: orange;
+}
+.all-blog{
+    display: flex;
+     gap: 2%;
+    flex-direction: row;
+    position: relative;
+    left:3%;
+}
+.all-blog .list-blog {
+    border: solid #fff;
+    width:30%;
+    height:50vh;
+    border-radius: 10px;
+}
+.list-blog{
+    background-color: #fff;
+}
+.list-blog .image10{
+    width:95%;
+    height:30vh;
+    position: relative;
+    left:3%;
+    top: 3%;
+    border-radius: 10px;
+}
+.list-blog .Browse-blog .image11{
+    width: 5%;
+    border-radius: 20px;
+    
+}
+.list-blog h6{
+    color: #d3d0d0;
+    margin-left: 3%;
+}
+.list-blog h5{
+    margin-left:3%;
+}
+.Browse-blog {
+    display: flex;
+    gap: 3%;
+    flex-direction: row;
+    position: relative;
+    left:5%;
+    top: 3%;
+}
+.Browse-blog b{
+  
+    color: #d3d0d0;
+}
+.fun{
+    background-color: black;
+    height:28vh;
+    margin-top: 10%;
+    width:90%;
+    margin-left:5%;
+    border-radius: 10px;
+}
+.funder {
+    position: relative;
+    top:10vh;
+    left:15%;
+    color: #fff;
+}
+.list-logo .image12{
+    width:5%;
+    height:5vh;
+    border-radius: 20px;
+}
+.logo-list .image13{
+    width:3%;
+}
+.footer-list{
+    display: flex;
+    gap:3%;
+    flex-direction: row;
+    position: relative;
+    top:20vh;
+    left:3%;
+}
+.logo1{
+    position: relative;
+    left:-15%;
+}
+.logo2{
+    position: relative;
+    left:-10%;
+}
+.logo3{
+    position: relative;
+    left:-8%;
+}
+.right{
+    position: relative;
+    top:30vh;
+    text-align: center;
+}
+.footer-all{
+    background-color: black;
+    color: #fff;
+    height:55vh;
+    width:95%;
+    margin-left: 2%;
+    border-radius:10px;
+}
+@media (max-width:650px) {
+    body{
+        overflow-x: hidden;
+    }
+    header{
+         z-index:999;
+    background-color: rgb(28, 28, 28);
+    color: #fff;
+    height:30px;
+    top:2%;
+    width:118%;
+    position: absolute;
+    left: 2%;
+    border-radius: 10px;
+}
+.section-header .image1{
+    width:5%;
+    position: relative;
+    top:-5px;
+}
+.section-header h4{
+    position: relative;
+    top:-4px;
+}
+nav{
+    position: relative;
+    top:40%;
+    width:118 ;
+    background-color: rgb(28, 28, 28) ;
+    border-radius:10px;
+}
+.start{
+    position:absolute;
+    top:5%;
+    right:10%;
+    width:33%;
+}
+.section-being{
+    position:absolute;
+    top:3%;
+    left:5%;
+}
+.section-bode{
+    position:relative;
+    left:10%;
+    top:60vh;
+}
+.section-bode .image4{
+    width:75%;
+    height:260px;
+    border-radius:70px 10px 10px 10px;
+}
+.section-bode1{
+    position: relative;
+    left:50%;
+    top:50vh;
+    background-color: black;
+    height:160px;
+    width:44%;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.section-bode1 .image5{
+    width:80%;
+    height:90px;
+    position: relative;
+    left:10%;
+    top:10px;
+    border-radius: 10px;
+}
+.section-bode2{
+    position: relative;
+    top:-20vh;
+}
+
+.all-section{
+    background-color: black;
+    position: absolute;
+    width:118%;
+    color: #fff;
+    left:2%;
+    top:10%;
+    height:117vh;
+    border-radius: 10px;
+}
+.Special{
+    display: flex;
+    gap:2vh;
+    flex-direction:column;
+    position: relative;
+    top:70px;
+    left:6vh;
+}
+
+.Special div{
+border: 1px solid black;
+width:95%;
+height:30vh;
+border-radius:10px;
+text-align: center;
+color: #fff;
+background-color: black;
+}
+.Special div h6{
+    position: relative;
+top:10vh;
+}
+.about{
+    position: relative;
+    top:95vh;
+    left:10vh;
+    color: #fff;
+}
+ .image7{
+    width:80%;
+    height:50vh;
+    position: relative;
+    left:40px;
+    top:20vh;
+    border-radius: 10px 30% 10px 10px;
+}
+
+.about .number{
+    display: flex;
+    gap:4vh;
+    flex-direction: column;
+    position: relative;
+    left:-1%;
+    top:-6vh;
+}
+.about .number span{
+    border: solid orange;
+    width:5%;
+    padding:1px;
+    border-radius: 7px;
+    background-color: orange;
+
+}
+.about .read{
+    border: 1px solid orange;
+    background-color: orange;
+    width:20%;
+    height:3vh;
+    text-align: center;
+    border-radius: 10px;
+}
+.all-about{
+    background-color: black;
+    position: absolute;
+    width:118%;
+    margin-top:20vh;
+    left:2%;
+    height:120vh;
+    border-radius:10px;
+}
+.client{
+    margin-top:10vh;
+    justify-content: center;
+    position: relative;
+    left:6%;
+}
+.alisting{
+    display: flex;
+    gap:10px;
+    flex-direction:column;
+    margin-top:90vh;
+    margin-left:10%;
+    justify-content: center;
+}
+.alisting div{
+    border: 1px solid  black;
+    width:110%;
+    height:40vh;
+    border-radius: 10px;
+    background-color: black;
+    color: #fff;
+}
+.all-say{
+    border:  solid #fff;
+    overflow-x: auto;
+    width:116%;
+    height:54vh;
+    display: flex;
+    flex-direction: row;
+    margin-left:2%;
+}
+.all-blog{
+    display: flex;
+     gap:2vh;
+    flex-direction:column;
+    position: relative;
+    left:5%;
+}
+.all-blog .list-blog {
+    border: solid #fff;
+    width:110%;
+    height:50vh;
+    border-radius: 10px;
+}
+.fun{
+    background-color: black;
+    height:28vh;
+    margin-top: 10%;
+    width:100%;
+    margin-left:10%;
+    border-radius: 10px;
+}
+.footer-list{
+    display: flex;
+    gap:5vh;
+    flex-direction:column;
+    position: relative;
+    top:20vh;
+    left:3%;
+}
+.logo{
+    position: relative;
+    top:-10vh;
+    left:10vh;
+}
+.logo1{
+    position: relative;
+    left:10vh;
+
+}
+.logo2{
+    position: relative;
+    left:10vh;
+
+}
+.logo3{
+    position: relative;
+    left:10vh;
+
+}
+.footer-all{
+    background-color: black;
+    color: #fff;
+    height:95vh;
+    width:117%;
+    margin-left: 2%;
+    border-radius:10px;
+}
+    
+}
